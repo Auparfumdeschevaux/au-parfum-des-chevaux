@@ -210,7 +210,7 @@ def page(fichier, titre, description, corps, image_partage=None, newsletter=True
 <link rel="icon" href="{LOGO}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Allura&family=Julius+Sans+One&family=Poiret+One&family=Raleway:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Julius+Sans+One&family=Poiret+One&family=Raleway:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
 <style>.visually-hidden{{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}</style>
 </head>
@@ -937,7 +937,7 @@ article = f"""
   <article class="article">
     <p class="meta"><a href="blog.html">← Blog</a> · Karine Peter · 4 mai · 2 min de lecture</p>
     <h1 style="font-size:clamp(2.3rem,5vw,3.4rem)">L'olfactothérapie au service de la médiation animale</h1>
-    <p class="script" style="font-size:2rem">Quand l'odeur devient médiatrice du lien</p>
+    <p class="script" style="font-size:1.6rem">Quand l'odeur devient médiatrice du lien</p>
     <figure style="margin:30px 0">{img("096e88_3262551567944989959f5afa0447ca17.jpg", "Apprendre à sentir, c'est apprendre à aimer", lazy=False)}</figure>
     <h2>Qu'est-ce que l'olfactothérapie animale ?</h2>
     {paras(
@@ -967,7 +967,7 @@ article = f"""
     {paras(
       "La combinaison de ces deux disciplines peut inviter des collaborations nouvelles et une médecine intégrative qui prend en compte l'être dans sa globalité.",
       "Sans sortir des structures déjà en place mais ensemble, trouver les atouts de nos compétences diverses pour les mettre au service d'un collectif renouvelé.")}
-    <p class="script" style="font-size:2.2rem;margin-top:30px">Karine Peter</p>
+    <p class="script" style="font-size:1.7rem;margin-top:30px">Karine Peter</p>
   </article>
 </section>"""
 page(ARTICLE_HREF, "L'olfactothérapie au service de la médiation animale | Au parfum des chevaux",
