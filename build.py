@@ -32,7 +32,8 @@ LIEN_INSCRIPTION = ""
 BREVO_ACTION = ""
 
 IMG = "images/"
-LOGO = IMG + "096e88_4a2929f90aca456ebf22ea88df547e2c.png"
+LOGO = IMG + "logo-embleme.png"
+LOGO_COMPLET = IMG + "logo-karine-peter.jpg"
 
 # ---------------------------------------------------------------------------
 # Outils
@@ -100,7 +101,7 @@ def entete(actif):
     return f"""
 <header class="entete">
   <div class="conteneur">
-    <a class="marque" href="index.html"><img src="{LOGO}" alt="" width="44" height="44"><span>{NOM_SITE}</span></a>
+    <a class="marque" href="index.html" aria-label="Karine Peter — {NOM_SITE}, accueil"><img src="{LOGO}" alt="" width="50" height="50"><span><b>Karine Peter</b><small>{NOM_SITE}</small></span></a>
     <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
     </button>
@@ -149,8 +150,7 @@ def pied():
   <div class="conteneur">
     <div class="grille">
       <div>
-        <a class="marque" href="index.html"><img src="{LOGO}" alt="" width="44" height="44"><span>{NOM_SITE}</span></a>
-        <p style="margin-top:16px">Karine Peter — Olfactothérapeute animalier, spécialité équine.</p>
+        <a href="index.html"><img class="logo-complet" src="{LOGO_COMPLET}" alt="Karine Peter — Au parfum des chevaux · Horse healing · Olfactothérapie · Formation" loading="lazy"></a>
         <div class="reseaux">
           <a href="{FACEBOOK}" aria-label="Facebook" target="_blank" rel="noopener">{ICONES['facebook']}</a>
           <a href="{INSTAGRAM}" aria-label="Instagram" target="_blank" rel="noopener">{ICONES['instagram']}</a>
@@ -210,7 +210,7 @@ def page(fichier, titre, description, corps, image_partage=None, newsletter=True
 <link rel="icon" href="{LOGO}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Julius+Sans+One&family=Poiret+One&family=Raleway:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
 <style>.visually-hidden{{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}</style>
 </head>
@@ -303,7 +303,7 @@ specialites = [
     ("1b8c81_4c2eb8273da24d0bba13bf7b233a6b51.png", "Bien-être"),
 ]
 spec_html = "".join(
-    f'<div class="specialite apparait"><img src="{IMG}{i}" alt="" style="filter:brightness(0) invert(1)" loading="lazy"><span>{t}</span></div>'
+    f'<div class="specialite apparait"><img src="{IMG}{i}" alt="" style="filter:brightness(0);opacity:.62" loading="lazy"><span>{t}</span></div>'
     for i, t in specialites)
 
 accueil = f"""
