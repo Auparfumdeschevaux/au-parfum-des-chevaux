@@ -48,7 +48,7 @@ p{margin:0 0 1em}
 .entete{position:sticky;top:0;z-index:50;background:rgba(244,243,239,.93);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--ligne)}
 .entete .conteneur{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
 .marque{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--foret)}
-.marque img{width:50px;height:50px;border-radius:50%;box-shadow:0 0 0 3px var(--vert-pale)}
+.marque img{width:50px;height:50px;border-radius:50%;box-shadow:0 0 0 1.5px var(--vert-pale)}
 .marque span{display:flex;flex-direction:column;line-height:1;white-space:nowrap}
 .marque b{font-family:var(--script);font-weight:600;font-size:1.55rem;color:var(--anthracite)}
 .marque small{font-family:var(--titre);font-size:.92rem;color:var(--bleu);letter-spacing:.04em;margin-top:2px}
