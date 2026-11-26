@@ -15,7 +15,7 @@ NOM_SITE = "Au parfum des chevaux"
 TEL = "07 87 76 54 82"
 TEL_LIEN = "+33787765482"
 EMAIL = "contact.auparfumdeschevaux@gmail.com"
-LIEU = "Écuries Ocalpa — La Réunion"
+LIEU = "Métropole et La Réunion"
 SIRET = "539 073 361 00054"
 NDE = "04973486797"
 FACEBOOK = "https://www.facebook.com/peter.karine/"
@@ -994,7 +994,7 @@ contact = f"""
   </div>
 </div>"""
 page("contact.html", "Contact & rendez-vous | Au parfum des chevaux",
-     "Prendre rendez-vous avec Karine Peter, olfactothérapeute animalier : téléphone, e-mail, Écuries Ocalpa.", contact,
+     "Prendre rendez-vous avec Karine Peter, olfactothérapeute animalier : téléphone, e-mail. En Métropole et à La Réunion.", contact,
      "096e88_933ada4efd404697a22d35c9c3042bc5.jpg")
 
 # ---------- Mentions légales ----------
