@@ -1003,7 +1003,7 @@ mentions = f"""
   <div class="conteneur etroit contenu">
     <h1 style="font-size:clamp(2.3rem,5vw,3.2rem)">Mentions légales</h1>
     <h2>Éditrice du site</h2>
-    {paras(f"Karine Peter — {NOM_SITE}<br>Adresse : <em>[à compléter]</em><br>Téléphone : {TEL}<br>E-mail : <a href='mailto:{EMAIL}'>{EMAIL}</a><br>SIRET : {SIRET}<br>Numéro de déclaration d'activité (NDE) : {NDE}")}
+    {paras(f"Karine Peter — {NOM_SITE}<br>Adresse : 466 chemin Badamier, 97410 Saint-Pierre, La Réunion<br>Téléphone : {TEL}<br>E-mail : <a href='mailto:{EMAIL}'>{EMAIL}</a><br>SIRET : {SIRET}<br>Numéro de déclaration d'activité (NDE) : {NDE}")}
     <h2>Hébergement</h2>
     {paras("GitHub Pages — GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.")}
     <h2>Données personnelles</h2>
