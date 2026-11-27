@@ -18,7 +18,7 @@ EMAIL = "contact.auparfumdeschevaux@gmail.com"
 LIEU = "Métropole et La Réunion"
 SIRET = "539 073 361 00054"
 NDE = "04973486797"
-FACEBOOK = "https://www.facebook.com/peter.karine/"
+FACEBOOK = "https://www.facebook.com/Wanyetula"
 INSTAGRAM = "https://www.instagram.com/au.parfum.des.chevaux/"
 LINKEDIN = "https://www.linkedin.com/in/karine-peter"
 
