@@ -19,7 +19,7 @@ LIEU = "Métropole et La Réunion"
 SIRET = "539 073 361 00054"
 NDE = "04973486797"
 FACEBOOK = "https://www.facebook.com/peter.karine/"
-INSTAGRAM = "https://www.instagram.com/karyne_peter_equiilibre/"
+INSTAGRAM = "https://www.instagram.com/au.parfum.des.chevaux/"
 LINKEDIN = "https://www.linkedin.com/in/karine-peter"
 
 # Lien d'inscription aux stages et formations (HelloAsso, Billetweb, Calendly…).
