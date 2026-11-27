@@ -111,6 +111,7 @@ def entete(actif):
       <li>{a("accompagnements.html", "Accompagnements")}<ul class="sous">{sous_acc}</ul></li>
       <li>{a("formations.html", "Formations & stages")}<ul class="sous">{sous_for}</ul></li>
       <li>{a("blog.html", "Blog")}</li>
+      <li>{a("podcasts.html", "Podcasts")}</li>
       <li>{a("contact.html", "Prendre rendez-vous", "cta")}</li>
     </ul>
   </div>
@@ -162,6 +163,7 @@ def pied():
         <li><a href="qui-suis-je.html">Qui suis-je</a></li>
         <li><a href="formations.html">Formations & stages</a></li>
         <li><a href="blog.html">Blog</a></li>
+        <li><a href="podcasts.html">Podcasts</a></li>
         <li><a href="contact.html">Contact</a></li>
         <li><a href="mentions-legales.html">Mentions légales</a></li>
       </ul></div>
@@ -973,6 +975,32 @@ article = f"""
 page(ARTICLE_HREF, "L'olfactothérapie au service de la médiation animale | Au parfum des chevaux",
      "Quand l'odeur devient médiatrice du lien : olfactothérapie animale, mémoire olfactive et médiation animale.",
      article, "096e88_3262551567944989959f5afa0447ca17.jpg")
+
+# ---------- Podcasts ----------
+# Lecteur Ausha : les nouveaux épisodes apparaissent tout seuls (flux https://feed.ausha.co/Wd8JdtkR1Vka).
+AUSHA_SHOW = "Wd8JdtkR1Vka"
+AUSHA_PAGE = "https://podcast.ausha.co/au-parfum-des-chevaux"
+podcasts = f"""
+<section>
+  <div class="conteneur">
+    <div class="centre apparait" style="max-width:680px;margin:0 auto 46px">
+      <span class="script">Le podcast</span><h1 style="font-size:clamp(2.4rem,5vw,3.6rem)">Au parfum des chevaux</h1>
+      <p style="color:var(--texte-doux)">Chaque mois, un nouvel épisode pour explorer le monde émotionnel des animaux, et des chevaux en particulier : olfactothérapie, neurosciences, éthologie et lien entre les espèces.</p>
+    </div>
+    <div class="apparait" style="max-width:900px;margin:0 auto;background:var(--papier);border-radius:var(--rayon);box-shadow:var(--ombre);overflow:hidden">
+      <iframe name="Ausha Podcast Player" title="Lecteur du podcast Au parfum des chevaux" frameborder="0" loading="lazy" id="ausha-podcast" height="420" style="border:none;width:100%;height:420px;display:block" allow="autoplay; clipboard-write" src="https://player.ausha.co/?showId={AUSHA_SHOW}&amp;color=%2356696a&amp;display=horizontal&amp;playlist=true&amp;v=3&amp;playerId=ausha-podcast"></iframe>
+    </div>
+    <script src="https://player.ausha.co/ausha-player.js"></script>
+    <div class="boutons apparait" style="justify-content:center;margin-top:34px">
+      <a class="bouton" href="{AUSHA_PAGE}" target="_blank" rel="noopener">Tous les épisodes</a>
+      <a class="bouton clair" href="https://feed.ausha.co/{AUSHA_SHOW}" target="_blank" rel="noopener">Flux RSS</a>
+    </div>
+    <p class="centre" style="color:var(--texte-doux);font-size:.95rem;margin-top:18px">Aussi disponible sur votre application de podcasts préférée.</p>
+  </div>
+</section>"""
+page("podcasts.html", "Podcasts | Au parfum des chevaux",
+     "Le podcast de Karine Peter : le monde émotionnel des animaux et des chevaux, olfactothérapie, neurosciences et éthologie. Un nouvel épisode chaque mois.",
+     podcasts)
 
 # ---------- Contact ----------
 contact = f"""
