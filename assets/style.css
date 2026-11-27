@@ -103,6 +103,8 @@ section{padding:96px 0}
 .fond-sauge h2::after{background:#fff}
 .intro{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
 .intro img{border-radius:var(--rayon);aspect-ratio:4/5;object-fit:cover;width:100%;box-shadow:var(--ombre)}
+.intro.paysage{grid-template-columns:1.15fr .85fr;gap:60px}
+.intro.paysage img{aspect-ratio:3/2}
 .intro.inverse{grid-template-columns:1.1fr .9fr}
 .intro.inverse>figure{order:2}
 figure{margin:0}
@@ -252,7 +254,7 @@ a.contact-carte:hover{box-shadow:var(--ombre)}
   body{font-size:16px}
   section{padding:68px 0}
   .heros{padding:30px 0 60px}
-  .heros .conteneur,.intro,.intro.inverse,.colonnes,.newsletter,.contact-grille{grid-template-columns:1fr;gap:36px}
+  .heros .conteneur,.intro,.intro.inverse,.intro.paysage,.colonnes,.newsletter,.contact-grille{grid-template-columns:1fr;gap:36px}
   .intro.inverse>figure{order:0}
   .heros-photo .vignette{left:auto;right:-10px;bottom:-24px;width:38%}
   .trois,.cartes,.temoignages,.etapes,.infos,.programme{grid-template-columns:1fr}
