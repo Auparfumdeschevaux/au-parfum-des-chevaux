@@ -80,18 +80,18 @@ h1 .signature{font-size:.78em;margin-bottom:.15em;padding-left:.12em}
 .menu .sous{position:absolute;top:100%;left:0;min-width:300px;background:var(--papier);border-radius:14px;box-shadow:var(--ombre);padding:10px;list-style:none;margin:6px 0 0;opacity:0;visibility:hidden;transform:translateY(6px);transition:.2s}
 .menu li:hover>.sous,.menu li:focus-within>.sous{opacity:1;visibility:visible;transform:none}
 .menu .sous a{white-space:normal;border-radius:10px;font-size:.92rem}
-.menu .cta{background:var(--lagon);color:#fff;margin-left:8px;font-family:var(--capitales);font-size:.8rem;letter-spacing:.1em}
-.menu .cta:hover,.menu .cta[aria-current=page]{background:var(--bleu-profond);color:#fff}
+.menu .cta{background:var(--bleu-brume);color:var(--texte-sur-brume);margin-left:8px;font-family:var(--capitales);font-size:.8rem;letter-spacing:.1em}
+.menu .cta:hover,.menu .cta[aria-current=page]{background:var(--lagon-clair);color:var(--texte-sur-brume)}
 .menu a{font-family:var(--corps)}
 .burger{display:none;background:none;border:0;padding:10px;cursor:pointer;color:var(--ardoise)}
 .burger svg{width:28px;height:28px}
 
 /* ---------- Boutons ---------- */
-.bouton{display:inline-flex;align-items:center;gap:.6em;padding:15px 24px;border-radius:999px;background:var(--lagon);color:#fff;text-decoration:none;font-family:var(--capitales);font-size:.8rem;letter-spacing:.1em;border:1px solid var(--lagon);transition:.25s;cursor:pointer;text-shadow:0 1px 1px rgba(37,110,121,.35)}
-.bouton:hover{background:var(--bleu-profond);border-color:var(--bleu-profond);color:#fff;transform:translateY(-1px)}
-.bouton.clair{background:transparent;color:var(--ardoise);border-color:var(--lagon-clair);text-shadow:none}
+.bouton{display:inline-flex;align-items:center;gap:.6em;padding:15px 24px;border-radius:999px;background:var(--bleu-brume);color:var(--texte-sur-brume);text-decoration:none;font-family:var(--capitales);font-size:.8rem;letter-spacing:.1em;border:1px solid var(--bleu-brume);transition:.25s;cursor:pointer}
+.bouton:hover{background:var(--lagon-clair);border-color:var(--lagon-clair);color:var(--texte-sur-brume);transform:translateY(-1px)}
+.bouton.clair{background:transparent;color:var(--ardoise);border-color:var(--bleu-brume)}
 .bouton.clair:hover{background:var(--jaune);border-color:var(--jaune);color:var(--ardoise)}
-.bouton.blanc{background:#fff;color:var(--ardoise);border-color:#fff;text-shadow:none}
+.bouton.blanc{background:#fff;color:var(--ardoise);border-color:#fff}
 .bouton.blanc:hover{background:var(--jaune);border-color:var(--jaune);color:var(--ardoise)}
 .boutons{display:flex;flex-wrap:wrap;gap:12px}
 
