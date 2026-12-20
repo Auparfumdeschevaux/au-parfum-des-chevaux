@@ -411,6 +411,12 @@ accueil = f"""
     </div>
   </div>
 </section>
+
+<section class="logo-final">
+  <div class="conteneur centre apparait">
+    <img src="{LOGO_CENTRE}" alt="Karine Peter — Au parfum des chevaux · Horse healing · Olfactothérapie · Formation" loading="lazy" width="360" height="360">
+  </div>
+</section>
 """
 page("index.html", "Au parfum des chevaux — Karine Peter, olfactothérapie animale",
      "Karine Peter, olfactothérapeute animalier spécialité équine à La Réunion : communication animale, olfactothérapie, horse healing, formations et stages.",
