@@ -32,8 +32,11 @@ LIEN_INSCRIPTION = ""
 BREVO_ACTION = ""
 
 IMG = "images/"
-LOGO = IMG + "logo-embleme.png"
-LOGO_COMPLET = IMG + "logo-karine-peter.jpg"
+# Logo (charte graphique de décembre 2026) : toujours sur fond blanc.
+PEINTURE = IMG + "peinture-cheval.png"      # la peinture seule
+FAVICON = IMG + "favicon.png"
+LOGO_COMPLET = IMG + "logo-karine-peter.jpg"  # version principale (texte à côté)
+LOGO_CENTRE = IMG + "logo-karine-peter-centre.jpg"  # version texte dessous
 
 # ---------------------------------------------------------------------------
 # Outils
@@ -101,7 +104,7 @@ def entete(actif):
     return f"""
 <header class="entete">
   <div class="conteneur">
-    <a class="marque" href="index.html" aria-label="Karine Peter — {NOM_SITE}, accueil"><img src="{LOGO}" alt="" width="50" height="50"><span><b>Karine Peter</b><small>{NOM_SITE}</small></span></a>
+    <a class="marque" href="index.html" aria-label="Karine Peter — {NOM_SITE}, accueil"><img src="{PEINTURE}" alt="" width="27" height="64"><span><b>Karine Peter</b><small>{NOM_SITE}</small></span></a>
     <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
     </button>
@@ -171,7 +174,7 @@ def pied():
         <li>📍 {LIEU}</li>
         <li><a href="tel:{TEL_LIEN}">{TEL}</a></li>
         <li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
-        <li style="margin-top:14px;font-size:.85rem;color:#a9b6af">SIRET {SIRET}<br>NDE {NDE}</li>
+        <li class="legal">SIRET {SIRET}<br>NDE {NDE}</li>
       </ul></div>
     </div>
     <div class="feder">
@@ -209,10 +212,10 @@ def page(fichier, titre, description, corps, image_partage=None, newsletter=True
 <meta property="og:title" content="{escape(titre)}">
 <meta property="og:description" content="{escape(description)}">
 {og}
-<link rel="icon" href="{LOGO}">
+<link rel="icon" href="{FAVICON}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Julius+Sans+One&family=Poiret+One&family=Raleway:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Julius+Sans+One&family=Lato:ital,wght@0,300;0,400;0,700;1,400&family=Poiret+One&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
 <style>.visually-hidden{{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}</style>
 </head>
@@ -305,7 +308,7 @@ specialites = [
     ("1b8c81_4c2eb8273da24d0bba13bf7b233a6b51.png", "Bien-être"),
 ]
 spec_html = "".join(
-    f'<div class="specialite apparait"><img src="{IMG}{i}" alt="" style="filter:brightness(0);opacity:.62" loading="lazy"><span>{t}</span></div>'
+    f'<div class="specialite apparait"><i class="picto" style="-webkit-mask-image:url({IMG}{i});mask-image:url({IMG}{i})" aria-hidden="true"></i><span>{t}</span></div>'
     for i, t in specialites)
 
 accueil = f"""
@@ -313,7 +316,7 @@ accueil = f"""
   <div class="conteneur">
     <div>
       <span class="surtitre">Olfactothérapeute animalier · Spécialité équine</span>
-      <h1><span class="script">Karine Peter</span>Quand les odeurs deviennent un langage</h1>
+      <h1><span class="signature">Karine Peter</span>Quand les odeurs deviennent un langage</h1>
       <p class="accroche">L'olfactothérapie s'ouvre comme une voie d'accompagnement : les stimulations olfactives agissent comme des clés de régulation émotionnelle, pour l'animal comme pour l'humain.</p>
       <div class="boutons">
         <a class="bouton" href="accompagnements.html">Découvrir les accompagnements</a>
@@ -419,7 +422,7 @@ qui = f"""
   <div class="conteneur">
     <div>
       <span class="surtitre">Qui suis-je ?</span>
-      <h1><span class="script">Karine Peter</span>Au-delà des mots, il y a une histoire</h1>
+      <h1><span class="signature">Karine Peter</span>Au-delà des mots, il y a une histoire</h1>
       <p class="accroche">Celle dans laquelle je me suis inscrite, dans une passion non dissimulée pour les différents règnes du vivant.</p>
     </div>
     <div class="heros-photo">
@@ -966,7 +969,7 @@ article = f"""
     {paras(
       "La combinaison de ces deux disciplines peut inviter des collaborations nouvelles et une médecine intégrative qui prend en compte l'être dans sa globalité.",
       "Sans sortir des structures déjà en place mais ensemble, trouver les atouts de nos compétences diverses pour les mettre au service d'un collectif renouvelé.")}
-    <p class="script" style="font-size:1.7rem;margin-top:30px">Karine Peter</p>
+    <p class="signature" style="margin-top:30px">Karine Peter</p>
   </article>
 </section>"""
 page(ARTICLE_HREF, "L'olfactothérapie au service de la médiation animale | Au parfum des chevaux",
@@ -985,7 +988,7 @@ podcasts = f"""
       <p style="color:var(--texte-doux)">Chaque mois, un nouvel épisode pour explorer le monde émotionnel des animaux, et des chevaux en particulier : olfactothérapie, neurosciences, éthologie et lien entre les espèces.</p>
     </div>
     <div class="apparait" style="max-width:900px;margin:0 auto;background:var(--papier);border-radius:var(--rayon);box-shadow:var(--ombre);overflow:hidden">
-      <iframe name="Ausha Podcast Player" title="Lecteur du podcast Au parfum des chevaux" frameborder="0" loading="lazy" id="ausha-podcast" height="420" style="border:none;width:100%;height:420px;display:block" allow="autoplay; clipboard-write" src="https://player.ausha.co/?showId={AUSHA_SHOW}&amp;color=%2356696a&amp;display=horizontal&amp;playlist=true&amp;v=3&amp;playerId=ausha-podcast"></iframe>
+      <iframe name="Ausha Podcast Player" title="Lecteur du podcast Au parfum des chevaux" frameborder="0" loading="lazy" id="ausha-podcast" height="420" style="border:none;width:100%;height:420px;display:block" allow="autoplay; clipboard-write" src="https://player.ausha.co/?showId={AUSHA_SHOW}&amp;color=%23256e79&amp;display=horizontal&amp;playlist=true&amp;v=3&amp;playerId=ausha-podcast"></iframe>
     </div>
     <script src="https://player.ausha.co/ausha-player.js"></script>
     <div class="boutons apparait" style="justify-content:center;margin-top:34px">
