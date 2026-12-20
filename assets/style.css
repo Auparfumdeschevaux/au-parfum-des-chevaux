@@ -254,11 +254,7 @@ a.contact-carte:hover{box-shadow:var(--ombre)}
 .reseaux a{width:40px;height:40px;border-radius:50%;border:1px solid rgba(99,99,97,.3);display:grid;place-items:center}
 .reseaux a:hover{background:#fff;text-decoration:none}
 .reseaux svg{width:18px;height:18px;fill:var(--ardoise)}
-.feder{margin-top:56px;padding-top:30px;border-top:1px solid var(--ligne);display:flex;gap:24px;align-items:center;flex-wrap:wrap}
-.feder .logos{display:flex;gap:12px;align-items:center;background:#fff;border-radius:10px;padding:8px 14px}
-.feder .logos img{height:44px;width:auto}
-.feder p{margin:0;font-size:.85rem;max-width:70ch;color:var(--ardoise)}
-.bas{margin-top:26px;font-size:.85rem;color:var(--ardoise);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.bas{margin-top:56px;padding-top:26px;border-top:1px solid var(--ligne);font-size:.85rem;color:var(--ardoise);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 
 /* Apparition douce */
 .apparait{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease}
