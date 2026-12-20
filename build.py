@@ -177,13 +177,6 @@ def pied():
         <li class="legal">SIRET {SIRET}<br>NDE {NDE}</li>
       </ul></div>
     </div>
-    <div class="feder">
-      <div class="logos">
-        <img src="{IMG}1b8c81_7d187606af6e4c3eb0c752f635722068.png" alt="Cofinancé par l'Union européenne" loading="lazy">
-        <img src="{IMG}1b8c81_c7251a19ff2147ab94169c0a3cf0da14.jpg" alt="Région Réunion" loading="lazy">
-      </div>
-      <p>Ce site a été financé par l'Union européenne dans le cadre du programme FEDER-FSE+ Réunion dont l'Autorité de gestion est la Région Réunion. L'Europe s'engage à La Réunion avec le fonds FEDER.</p>
-    </div>
     <div class="bas"><span>© Karine Peter — {NOM_SITE}</span><span>Les séances ne remplacent pas un suivi vétérinaire ou médical.</span></div>
   </div>
 </footer>"""
@@ -994,7 +987,7 @@ podcasts = f"""
       <p style="color:var(--texte-doux)">Chaque mois, un nouvel épisode pour explorer le monde émotionnel des animaux, et des chevaux en particulier : olfactothérapie, neurosciences, éthologie et lien entre les espèces.</p>
     </div>
     <div class="apparait" style="max-width:900px;margin:0 auto;background:var(--papier);border-radius:var(--rayon);box-shadow:var(--ombre);overflow:hidden">
-      <iframe name="Ausha Podcast Player" title="Lecteur du podcast Au parfum des chevaux" frameborder="0" loading="lazy" id="ausha-podcast" height="420" style="border:none;width:100%;height:420px;display:block" allow="autoplay; clipboard-write" src="https://player.ausha.co/?showId={AUSHA_SHOW}&amp;color=%23256e79&amp;display=horizontal&amp;playlist=true&amp;v=3&amp;playerId=ausha-podcast"></iframe>
+      <iframe name="Ausha Podcast Player" title="Lecteur du podcast Au parfum des chevaux" frameborder="0" loading="lazy" id="ausha-podcast" height="420" style="border:none;width:100%;height:420px;display:block" allow="autoplay; clipboard-write" src="https://player.ausha.co/?showId={AUSHA_SHOW}&amp;color=%23a9c3c0&amp;display=horizontal&amp;playlist=true&amp;v=3&amp;playerId=ausha-podcast"></iframe>
     </div>
     <script src="https://player.ausha.co/ausha-player.js"></script>
     <div class="boutons apparait" style="justify-content:center;margin-top:34px">
@@ -1045,8 +1038,6 @@ mentions = f"""
            "Les adresses e-mail confiées pour la newsletter sont gérées avec Brevo (Sendinblue SAS, France) et utilisées uniquement pour l'envoi de la lettre d'information. Chaque envoi contient un lien de désinscription. Vous pouvez à tout moment demander l'accès, la rectification ou la suppression de vos données en écrivant à " + f"<a href='mailto:{EMAIL}'>{EMAIL}</a>.")}
     <h2>Avertissement</h2>
     {paras("Les accompagnements proposés ne remplacent en aucun cas un suivi vétérinaire, comportemental ou médical. Ils viennent en complément.")}
-    <h2>Financement</h2>
-    {paras("Ce site a été financé par l'Union européenne dans le cadre du programme FEDER-FSE+ Réunion dont l'Autorité de gestion est la Région Réunion.")}
   </div>
 </section>"""
 page("mentions-legales.html", "Mentions légales | Au parfum des chevaux", "Mentions légales du site Au parfum des chevaux.",
